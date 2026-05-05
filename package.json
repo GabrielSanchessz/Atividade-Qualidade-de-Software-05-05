@@ -1,0 +1,47 @@
+{
+  "name": "agenda-facil",
+  "version": "1.0.0",
+  "description": "Sistema de agendamentos online com filtro por cidades e múltiplos níveis de acesso",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server/index.js",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/*.test.js",
+    "test:integration": "vitest run tests/integration/",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Higor1107/atividade-avaliativa-qualidade-de-software.git"
+  },
+  "keywords": [
+    "agendamento",
+    "scheduling",
+    "supabase",
+    "ci-cd"
+  ],
+  "author": "Gabriel Sanches de Souza & Higo da Silva Monteiro de Souza",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Higor1107/atividade-avaliativa-qualidade-de-software/issues"
+  },
+  "homepage": "https://Higor1107.github.io/atividade-avaliativa-qualidade-de-software/",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.9.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.4",
+    "supertest": "^7.2.2",
+    "vite": "^6.3.1",
+    "vitest": "^3.1.1"
+  }
+}
